@@ -97,39 +97,30 @@ fun Kitalalas() {
                 fontSize = 20.sp
             )
         }
-        Button(
-            onClick = {
-
-            }
-        ) {
-            Text(
-                text = elet.toString(),
-                fontSize = 20.sp
-            )
-        }
-        Button(
-            onClick = {
-
-            }
-        ) {
-            Text(
-                text = uzenet,
-                fontSize = 20.sp
-            )
-        }
-
         if(jatek){
             Button(onClick = {
                 uzenet = ""
                 kitalalandoSzam = Random.nextInt(1, 10)
                 tippSzam = 1
                 elet = 5
-                jatek = true
+                jatek = false
             }){
                 Text("Újrakezdés")
             }
         }
+            Text(
+                text = elet.toString(),
+                fontSize = 20.sp
+            )
+
+            Text(
+                text = uzenet,
+                fontSize = 20.sp
+            )
+        }
+
+
 
     }
-}
+
 
